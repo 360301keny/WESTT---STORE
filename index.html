@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WESTT STORE - Veste o teu estilo</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080808;color:white;font-family:Arial,sans-serif}
+header{background:#111;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:30px;font-weight:900;letter-spacing:3px}
+.logo span{color:#e50914}
+nav{display:flex;gap:20px}
+nav a{color:white;text-decoration:none;font-size:13px}
+nav a:hover{color:#e50914}
+.cart{border:1px solid #e50914;padding:10px}
+.hero{min-height:400px;padding:70px 8%;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 50%,#462020,#171717 45%,#080808 80%)}
+.hero div{max-width:550px}
+.tag{color:#e50914;letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(42px,8vw,76px);margin:20px 0;font-weight:900}
+h1 span{color:#e50914}
+.hero p{color:#bbb;line-height:1.7}
+.btn{display:inline-block;background:#e50914;color:white;padding:14px 25px;margin-top:25px;text-decoration:none;font-weight:bold}
+section.catalog{padding:50px 6%}
+h2{font-size:26px;margin-bottom:12px}
+.sub{color:#888;font-size:13px;margin-bottom:25px}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}
+.category{padding:22px 10px;text-align:center;background:#191919;border:1px solid #333;color:white;text-decoration:none;font-weight:bold}
+.category:hover{border-color:#e50914}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.product{background:#151515;border:1px solid #292929;border-radius:4px;overflow:hidden}
+.product-art{height:220px;background:radial-gradient(circle,#414141,#171717 70%);display:flex;align-items:center;justify-content:center;position:relative}
+.symbol{font-size:75px;font-weight:900;color:#eee}
+.product-art small{position:absolute;bottom:12px;color:#e50914;letter-spacing:3px}
+.info{padding:16px}
+.info h3{margin-bottom:8px}
+.info p{font-size:12px;color:#aaa;margin-bottom:15px}
+.info button{width:100%;padding:11px;background:transparent;color:white;border:1px solid #e50914;cursor:pointer}
+.info button:hover{background:#e50914}
+.banner{margin:10px 6% 50px;padding:45px 20px;text-align:center;background:linear-gradient(120deg,#351414,#171717,#080808);border:1px solid #333}
+.banner h2{font-size:30px}
+.banner p{color:#bbb;line-height:1.8}
+footer{padding:30px;text-align:center;background:#111;color:#888;font-size:12px;line-height:2}
+footer strong{color:white}
+@media(max-width:600px){
+header{padding:15px 4%}
+nav{width:100%;justify-content:space-between}
+nav a{font-size:11px}
+.hero{min-height:350px;padding:45px 6%}
+section.catalog{padding:38px 5%}
+.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.product-art{height:165px}
+.symbol{font-size:55px}
+.info{padding:11px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">WESTT<span>.</span></div>
+<nav>
+<a href="#inicio">Início</a>
+<a href="#categorias">Categorias</a>
+<a href="#colecao">Coleção</a>
+</nav>
+<div class="cart">Carrinho: <span id="count">0</span></div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+<div>
+<div class="tag">WESTT ORIGINAL COLLECTION</div>
+<h1>VESTE O TEU <span>ESTILO.</span></h1>
+<p>Streetwear, atitude e identidade. Descobre a coleção WESTT e encontra peças que representam o teu estilo.</p>
+<a href="#colecao" class="btn">DESCOBRIR COLEÇÃO</a>
+</div>
+</section>
+
+<section class="catalog" id="categorias">
+<h2>EXPLORA A WESTT</h2>
+<p class="sub">Escolhe a tua categoria.</p>
+<div class="categories">
+<a class="category" href="#hoodies">Hoodies</a>
+<a class="category" href="#conjuntos">Conjuntos</a>
+<a class="category" href="#calcas">Calças</a>
+<a class="category" href="#calcas">Calções</a>
+<a class="category" href="#bone">Bonés</a>
+<a class="category" href="#sapatilhas">Sapatilhas</a>
+</div>
+</section>
+
+<section class="catalog" id="colecao">
+<h2>WESTT COLLECTION</h2>
+<p class="sub">Modelos de demonstração inspirados no nosso cartaz.</p>
+<div class="products">
+
+<article class="product" id="hoodies">
+<div class="product-art"><div class="symbol">W</div><small>BLUE EDITION</small></div>
+<div class="info"><h3>Hoodie Blue</h3><p>Azul · Estampa gráfica nas costas</p><button onclick="add('Hoodie Blue')">Adicionar à lista</button></div>
+</article>
+
+<article class="product">
+<div class="product-art"><div class="symbol">W</div><small>BLACK EDITION</small></div>
+<div class="info"><h3>Hoodie Black</h3><p>Preto · Detalhes discretos</p><button onclick="add('Hoodie Black')">Adicionar à lista</button></div>
+</article>
+
+<article class="product">
+<div class="product-art"><div class="symbol">W</div><small>PINK EDITION</small></div>
+<div class="info"><h3>Hoodie Pink</h3><p>Rosa · Design urbano</p><button onclick="add('Hoodie Pink')">Adicionar à lista</button></div>
+</article>
+
+<article class="product" id="conjuntos">
+<div class="product-art"><div class="symbol">W</div><small>GREY SET</small></div>
+<div class="info"><h3>Conjunto Grey</h3><p>Cinzento · Sweat e calças compridas</p><button onclick="add('Conjunto Grey')">Adicionar à lista</button></div>
+</article>
+
+<article class="product" id="calcas">
+<div class="product-art"><div class="symbol">W</div><small>STREET FIT</small></div>
+<div class="info"><h3>Baggy Jeans</h3><p>Denim · Corte descontraído</p><button onclick="add('Baggy Jeans')">Adicionar à lista</button></div>
+</article>
+
+<article class="product">
+<div class="product-art"><div class="symbol">W</div><small>CASUAL SET</small></div>
+<div class="info"><h3>Conjunto Casual</h3><p>T-shirt e calções</p><button onclick="add('Conjunto Casual')">Adicionar à lista</button></div>
+</article>
+
+<article class="product" id="bone">
+<div class="product-art"><div class="symbol">W</div><small>CAP COLLECTION</small></div>
+<div class="info"><h3>Bonés WESTT</h3><p>Preto, branco, rosa, azul e cinzento</p><button onclick="add('Bonés WESTT')">Adicionar à lista</button></div>
+</article>
+
+<article class="product" id="sapatilhas">
+<div class="product-art"><div class="symbol">W</div><small>FOOTWEAR</small></div>
+<div class="info"><h3>Sapatilhas WESTT</h3><p>Modelos urbanos rosa e preto</p><button onclick="add('Sapatilhas WESTT')">Adicionar à lista</button></div>
+</article>
+
+<article class="product">
+<div class="product-art"><div class="symbol">W</div><small>WHITE EDITION</small></div>
+<div class="info"><h3>Sweat White</h3><p>Branca · Gola com fecho</p><button onclick="add('Sweat White')">Adicionar à lista</button></div>
+</article>
+
+</div>
+</section>
+
+<section class="banner">
+<h2>WESTT — VESTE O TEU ESTILO</h2>
+<p>Não sigas apenas tendências.<br>Cria a tua própria identidade.</p>
+</section>
+</main>
+
+<footer>
+<strong>WESTT STORE</strong><br>
+Veste o teu estilo.<br>
+Loja de demonstração · 2026
+</footer>
+
+<script>
+let count=0;
+function add(product){
+count++;
+document.getElementById('count').textContent=count;
+alert(product+' foi adicionado à lista de demonstração.');
+}
+</script>
+</body>
+</html>
